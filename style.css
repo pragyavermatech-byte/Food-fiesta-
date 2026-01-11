@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+}
+
+/* Remove default anchor styles */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Header */
+.main-header {
+    background-color: #e67e22;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.main-header h1 {
+    font-size: 36px;
+}
+
+.main-header p {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+/* Cuisine Cards */
+.cuisine-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    padding: 40px;
+}
+
+.cuisine-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+.cuisine-card:hover {
+    transform: translateY(-8px);
+}
+
+.cuisine-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.cuisine-card h2 {
+    text-align: center;
+    padding: 15px;
+    color: #333;
+}
+
+/* Food List */
+.food-list {
+    padding: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* Food Cards */
+.food-card {
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 220px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    text-align: center;
+    cursor: pointer;
+}
+
+.food-card:hover {
+    transform: translateY(-8px);
+}
+
+.food-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.food-card h3 {
+    padding: 10px;
+    font-size: 18px;
+    color: #333;
+}
+
+/* Footer */
+.main-footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.main-footer a {
+    color: white;
+    font-weight: bold;
+}
